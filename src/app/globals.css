@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Thème sombre premium — inspiration automobile haut de gamme */
+@layer base {
+  :root {
+    --background: 240 6% 4%;
+    --foreground: 40 12% 92%;
+    --card: 240 6% 7%;
+    --card-foreground: 40 12% 92%;
+    --primary: 43 60% 52%; /* or champagne */
+    --primary-foreground: 240 6% 6%;
+    --secondary: 240 5% 14%;
+    --secondary-foreground: 40 12% 92%;
+    --muted: 240 5% 12%;
+    --muted-foreground: 240 5% 60%;
+    --accent: 240 5% 16%;
+    --accent-foreground: 40 12% 92%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5% 16%;
+    --input: 240 5% 20%;
+    --ring: 43 60% 52%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  ::selection {
+    @apply bg-primary/30;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .gold-gradient {
+    background: linear-gradient(120deg, #d4af37 0%, #f5e7b8 45%, #d4af37 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
